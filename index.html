@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oi, Prof 👀</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#ffe8f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.caixa{
+    text-align:center;
+}
+
+h1{
+    color:#ff4d88;
+    font-size:45px;
+}
+
+p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+button{
+    padding:15px 30px;
+    font-size:18px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#sim{
+    background:#ff4d88;
+    color:white;
+}
+
+#sim:hover{
+    background:#ff2f73;
+}
+
+#nao{
+    background:#ddd;
+}
+
+#nao:hover{
+    background:#ccc;
+}
+</style>
+
+</head>
+<body>
+
+<div class="caixa">
+
+<h1>Oi, Leleo</h1>
+
+<p>Você aceita clicar e ler uma mensagem especial?</p>
+
+<button id="sim">Sim</button>
+<button id="nao">Não</button>
+
+</div>
+
+<script>
+
+// Quando clicar em "Sim"
+document.getElementById("sim").onclick = () => {
+
+    alert("Oi, Prof. 👀");
+    alert("Era só isso mesmo.");
+    alert("Melhoras <3");
+
+};
+
+// Quando clicar em "Não"
+document.getElementById("nao").onclick = () => {
+
+    alert("Então vai tomar no meio do olho do seu cú :)");
+
+};
+
+</script>
+
+</body>
+</html>
